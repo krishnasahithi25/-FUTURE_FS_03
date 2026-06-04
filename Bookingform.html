@@ -1,0 +1,100 @@
+<!doctype html>
+<html>
+<head>
+    <title>BOOKING FORM</title>
+    <link rel="stylesheet" href="rstyle.css">
+</head>
+
+<body id="booking-body">
+
+    <h1>BOOKING TABLE FORM</h1>
+
+    <form>
+
+        <table>
+
+            <tr>
+                <th>Name:</th>
+                <td>
+                    <input type="text" id="name" required>
+                </td>
+            </tr>
+
+            <tr>
+                <th>Phone Number:</th>
+                <td>
+                    <input type="tel"
+                           id="Phonenumber"
+                           pattern="[0-9]{10}"
+                           placeholder="Enter your number"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <th>Coupon Number:</th>
+
+                <td>
+
+                    <h3>Tiffins</h3>
+
+                    <select id="coupennumber">
+                        <option>A1</option>
+                        <option>A2</option>
+                        <option>A3</option>
+                        <option>A4</option>
+                        <option>A5</option>
+                    </select>
+
+                    <h3>Non-Veg</h3>
+
+                    <select>
+                        <option>B1</option>
+                        <option>B2</option>
+                        <option>B3</option>
+                        <option>B4</option>
+                    </select>
+
+                    <h3>Veg</h3>
+
+                    <select>
+                        <option>C1</option>
+                        <option>C2</option>
+                        <option>C3</option>
+                        <option>C4</option>
+                    </select>
+
+                    <h3>Soft Drinks</h3>
+
+                    <select>
+                        <option>D1</option>
+                        <option>D2</option>
+                        <option>D3</option>
+                        <option>D4</option>
+                    </select>
+
+                </td>
+            </tr>
+
+            <tr>
+                <th>Address:</th>
+
+                <td>
+                    <textarea id="Address" required></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <button id="btn">ORDER NOW!!</button>
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+    <script src="rscript.js"></script>
+
+</body>
+</html>
